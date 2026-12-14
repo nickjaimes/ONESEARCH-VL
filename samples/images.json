@@ -1,0 +1,168 @@
+{
+  "note": "Descriptions in this file were written by a person. They are NOT vision-model output. No vision-language model ran for this demo. ocr_text / ocr_lines are the saved output of a real RapidOCR (rapidocr-onnxruntime) run on Dec 15, 2026, in the workshop. The demo uses this saved OCR text by default; `python3 research.py --ocr \"question\"` re-runs OCR live.",
+  "images": [
+    {
+      "file": "evacuation-route-map.png",
+      "caption": "Evacuation route map from Riverside Park to Hilltop School",
+      "description": "A white map panel with a dark blue title band. A pale blue river runs along the bottom edge of the map. Three thick arrows in a strong blue colour point toward the right, each one higher than the one before, showing the walking direction. A green hill shape sits in the top right corner. A red cross mark sits over a small bridge drawing near the bottom right, over the river.",
+      "ocr_text": "EVACUATION\nROUTE\nSTART: RIVERSIDE PARK\nFOLLOWBLUE ARROWS\nSAFE GROUND:\nHILLTOP\nSCHOOL\nDISTANCE: 800\nMETRES\nDO NOT CROSS THE BRIDGE",
+      "ocr_lines": [
+        {
+          "text": "EVACUATION",
+          "confidence": 0.9949
+        },
+        {
+          "text": "ROUTE",
+          "confidence": 0.996
+        },
+        {
+          "text": "START: RIVERSIDE PARK",
+          "confidence": 0.9723
+        },
+        {
+          "text": "FOLLOWBLUE ARROWS",
+          "confidence": 0.9692
+        },
+        {
+          "text": "SAFE GROUND:",
+          "confidence": 0.9527
+        },
+        {
+          "text": "HILLTOP",
+          "confidence": 0.9948
+        },
+        {
+          "text": "SCHOOL",
+          "confidence": 0.9976
+        },
+        {
+          "text": "DISTANCE: 800",
+          "confidence": 0.9589
+        },
+        {
+          "text": "METRES",
+          "confidence": 0.9925
+        },
+        {
+          "text": "DO NOT CROSS THE BRIDGE",
+          "confidence": 0.9714
+        }
+      ],
+      "ocr_note": "RapidOCR run Dec 15, 2026; 10 lines read"
+    },
+    {
+      "file": "flood-warning-sign.png",
+      "caption": "Flood warning sign for the riverside district",
+      "description": "A warning sign with a red title band and a thick red border. A yellow triangle with a black exclamation mark sits at the top right. Dark letters sit on a white background. A blue wave band runs along the bottom edge of the sign.",
+      "ocr_text": "FLOOD\nWARNING\nWATER\nRLEVEL RISING\nMOVE\nTO\nHIGH\nGROUND\nNOW\nNEXT UPDATE: 18:00\nIN EMERGENCY \n CALL\n119",
+      "ocr_lines": [
+        {
+          "text": "FLOOD",
+          "confidence": 0.9964
+        },
+        {
+          "text": "WARNING",
+          "confidence": 0.9866
+        },
+        {
+          "text": "WATER",
+          "confidence": 0.9952
+        },
+        {
+          "text": "RLEVEL RISING",
+          "confidence": 0.9318
+        },
+        {
+          "text": "MOVE",
+          "confidence": 0.9917
+        },
+        {
+          "text": "TO",
+          "confidence": 0.9925
+        },
+        {
+          "text": "HIGH",
+          "confidence": 0.9971
+        },
+        {
+          "text": "GROUND",
+          "confidence": 0.993
+        },
+        {
+          "text": "NOW",
+          "confidence": 0.998
+        },
+        {
+          "text": "NEXT UPDATE: 18:00",
+          "confidence": 0.9725
+        },
+        {
+          "text": "IN EMERGENCY ",
+          "confidence": 0.9594
+        },
+        {
+          "text": " CALL",
+          "confidence": 0.9657
+        },
+        {
+          "text": "119",
+          "confidence": 0.9986
+        }
+      ],
+      "ocr_note": "RapidOCR run Dec 15, 2026; 13 lines read"
+    },
+    {
+      "file": "go-bag-checklist.png",
+      "caption": "Go bag checklist poster",
+      "description": "A checklist poster with a green title band. Five empty square tick boxes run down the left side, one beside each item on the list. A simple orange backpack drawing sits in the bottom right corner of the poster.",
+      "ocr_text": "GO\nBAG\nCHECKLIST\nWATER: 3 LITRES\nTORCHAND\nRADIO\nMEDICINE\nCOPIES\nOF DOCUMENTS\nPHONE\nCHARGER",
+      "ocr_lines": [
+        {
+          "text": "GO",
+          "confidence": 0.9943
+        },
+        {
+          "text": "BAG",
+          "confidence": 0.9949
+        },
+        {
+          "text": "CHECKLIST",
+          "confidence": 0.9909
+        },
+        {
+          "text": "WATER: 3 LITRES",
+          "confidence": 0.9458
+        },
+        {
+          "text": "TORCHAND",
+          "confidence": 0.9964
+        },
+        {
+          "text": "RADIO",
+          "confidence": 0.9909
+        },
+        {
+          "text": "MEDICINE",
+          "confidence": 0.9958
+        },
+        {
+          "text": "COPIES",
+          "confidence": 0.9972
+        },
+        {
+          "text": "OF DOCUMENTS",
+          "confidence": 0.9753
+        },
+        {
+          "text": "PHONE",
+          "confidence": 0.9983
+        },
+        {
+          "text": "CHARGER",
+          "confidence": 0.9965
+        }
+      ],
+      "ocr_note": "RapidOCR run Dec 15, 2026; 11 lines read"
+    }
+  ]
+}
